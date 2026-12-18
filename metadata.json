@@ -1,0 +1,8 @@
+{
+  "name": "Remix CIFRA FLOW — Educación Financiera y Ciberseguridad",
+  "description": "Plataforma interactiva de ciberseguridad, finanzas y economía digital separada por edades: Niños, Jóvenes y Adultos. Aprende, supera simulaciones sin riesgo y eleva tu AIK Score.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

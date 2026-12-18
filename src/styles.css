@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/icon?family=Material+Icons');
+@import "tailwindcss";
+
+@theme {
+  --font-display: 'Montserrat', sans-serif;
+  --font-sans: 'Poppins', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --color-deep-space: #131D38;
+  --color-galactic-deep: #182546;
+  --color-galactic-blue: #00D4FF;
+  --color-galactic-electric: #2563EB;
+  --color-knowledge: #7C3AED;
+  --color-action: #F472B6;
+  --color-wealth: #00D4FF;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  font-family: var(--font-sans);
+  background-color: #131D38;
+  background-image:
+    radial-gradient(ellipse 75% 48% at 14% 4%, rgba(0, 212, 255, 0.18), transparent 64%),
+    radial-gradient(ellipse 68% 48% at 88% 16%, rgba(244, 114, 182, 0.18), transparent 62%),
+    radial-gradient(ellipse 80% 55% at 50% 98%, rgba(124, 58, 237, 0.18), transparent 72%),
+    linear-gradient(180deg, #121B36 0%, #172344 52%, #1D1840 100%);
+  background-attachment: scroll;
+  scroll-padding-top: 88px;
+  color: #F0F6FF;
+  overflow-x: hidden;
+  width: 100%;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+  text-wrap: balance;
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.glass-panel {
+  background: rgba(22, 33, 66, 0.78);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.glass-panel-elevated {
+  background: rgba(20, 30, 60, 0.94);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.galactic-frame {
+  box-shadow:
+    0 0 0 1px rgba(0, 212, 255, 0.24),
+    0 20px 60px -15px rgba(8, 12, 30, 0.7);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
