@@ -1,0 +1,19 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "cifraflow-marketing-dev",
+  "main": "cloudflare/worker.js",
+  "compatibility_date": "2026-10-19",
+  "assets": {
+    "directory": "./dist/app/browser",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "cifraflow-marketing-db-dev",
+      "database_id": "31a297ec-19f5-4668-9bb7-74915593a5de"
+    }
+  ]
+}
